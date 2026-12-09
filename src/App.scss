@@ -71,3 +71,7 @@
   .intro-copy { padding: 2.5rem 1.25rem; }
   .intro-photo { height: min(65vw, 320px); object-position: 50% 35%; }
 }
+@media (max-width: 991.98px) {
+  .side-header #header .primary-menu { position: relative; }
+  .side-header section[id] { scroll-margin-top: 4.5rem; }
+}
