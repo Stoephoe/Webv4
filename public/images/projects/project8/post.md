@@ -1,8 +1,6 @@
 ---
 title: Propeller blades
-categories:
-  - Cleanmobility
-  - School
+categories: [Marine engineering]
 cover: 2.jpeg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

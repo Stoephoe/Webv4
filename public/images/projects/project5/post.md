@@ -1,7 +1,6 @@
 ---
 title: Grease
-categories:
-  - Theater
+categories: [Stage & lighting]
 cover: 1.jpg
 client: Musical Zaanlands
 technologies: SketchUp

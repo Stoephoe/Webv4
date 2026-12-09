@@ -1,8 +1,6 @@
 ---
 title: Rudder
-categories:
-  - Cleanmobility
-  - School
+categories: [Marine engineering]
 cover: 7.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

@@ -1,8 +1,6 @@
 ---
-title: Monaco Energy Boat Challange 2023
-categories:
-  - Cleanmobility
-  - School
+title: Monaco Energy Boat Challenge 2023
+categories: [Marine engineering]
 cover: 1.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

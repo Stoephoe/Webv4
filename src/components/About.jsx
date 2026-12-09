@@ -8,7 +8,7 @@ export default function About({ darkTheme }) {
         <h2>About me</h2>
         <p>I started working offshore in December 2023 after studying mechanical engineering at the Amsterdam University of Applied Sciences. My work takes me from the control room to the equipment itself, tracking down faults and carrying out maintenance.</p>
         <p>I first got involved with solar boats at university, working on the hull and hydrofoils. I still help build a solar-powered racing boat in my spare time.</p>
-        <div className="intro-links">
+        <div id="contact" className="intro-links">
           <CvLink />
           <a href="mailto:stefvandermeer@outlook.com">Email me</a>
         </div>

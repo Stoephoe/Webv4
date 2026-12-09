@@ -1,12 +1,13 @@
 ---
-title: 3D printer project
-categories:
-  - Personal
+title: Building a fixed-gantry StealthChanger
+categories: [3D printing]
 cover: 9.jpg
-technologies: Inventor, Fusion, AutoCad, Duet 3D, Prusa Slicer
+technologies: Fusion, Monolith gantry, Anthead tools, Klipper
 industry: Design, Engineering and Production
-date: Ongoing
+date: Ongoing · December 2026
+updated: "2026-12-09"
 gallery:
+  - spool-clearance.webp
   - 1.jpg
   - 3.jpg
   - 5.jpg
@@ -19,8 +20,14 @@ gallery:
   - 7.JPG
 ---
 
-Through the knowledge I gained during my studies, I developed an interest in 3D printing. In my second year of study, I purchased my first 3D printer, a Prusa Mini. However, I was not satisfied with just that. Inspired by the internet, I decided to build my own printer, and at that time, the Voron 2.4 was the most popular DIY printer. I bought all the necessary components and began the construction. While building it, I got inspired by the concept of a toolchanger. Before the Voron could print anything, I started the conversion to a toolchanger. Not many people take on this challenge, so I found myself in unfamiliar territory. Most of the parts for the toolchanger are my own design and were 3D printed on my Prusa.
+My Prusa Mini printed the parts for my first toolchanger. I started with a Voron 2.4 350, tried a lifting tool rack and eventually built a machine that printed with two heads. Cable routing and an unreliable cable-operated tool lock taught me what I wanted to change in the next build.
 
-The toolchanger went through several iterations. Initially, it was a simple addition to the Voron, but it proved not to be strong enough. However, the concept of a lift for print heads persisted. The second iteration showed more promise, but I encountered issues with the cabling of the print heads. After that, I decided to make a permanent extension that didn't require additional moving axes. I also modified the movement of the Z-axis from a moving gantry to a moving bed on ball screws.
+## Five tools across the front
 
-After the conversion, very little of the original Voron remains, only the electronics, the print bed, the frame, and the rails are original. The printer is fully operational and can now print with two print heads. It's now just a matter of fine-tuning the systems.
+I’m rebuilding the printer around a fixed Monolith gantry and a three-point, belt-driven moving bed. An 80 mm extension at the front gives me room to park five compact Anthead tools. The carriage picks each tool up sideways. In CAD the tools sit about 5 mm apart, and I mirrored the last dock so it clears the gantry idler.
+
+The gantry is mounted, the XY belts are routed and I’ve picked up the first tool by hand. The next milestone is a repeatable, powered pickup and release with one tool, followed by its first print. For the first Anthead I’ve chosen an Orbiter extruder and a TZ V6 2.0 hotend. The electronics are based on a BTT Kraken with Nitehawk USB toolboards.
+
+## Where the filament goes
+
+The moving bed and its hangers share space with the filament spools. I’m designing the side compartments around four internal spools to start with, two per side, with EMU Filamentalist rewinders to take up slack. A fifth position in the raised top enclosure is still an option. The CAD section in the gallery shows the clearance I measured for that layout. The workshop photos show the earlier toolchanger build.

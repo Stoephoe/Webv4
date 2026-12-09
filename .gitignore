@@ -136,4 +136,3 @@ dist
 /src/generated/
 /build/
 /public/portfolio/*.html
-!/public/portfolio/confetti.html

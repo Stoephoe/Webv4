@@ -1,7 +1,6 @@
 ---
 title: Forbo Internship
-categories:
-  - Work
+categories: [Industrial engineering]
 cover: 1.jpg
 client: Forbo Flooring Systems Assendelft
 technologies: Inventor, Fusion, Matlab and Eiger

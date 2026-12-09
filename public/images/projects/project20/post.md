@@ -1,8 +1,6 @@
 ---
 title: Braccu
-categories:
-  - Cleanmobility
-  - School
+categories: [Energy & mobility]
 cover: 1.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Beunen

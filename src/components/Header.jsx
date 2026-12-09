@@ -126,7 +126,7 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
                     setIsNavModalClose(true);
                   }}
                 >
-                  Resume
+                  Résumé
                 </Link>
               </li>
 

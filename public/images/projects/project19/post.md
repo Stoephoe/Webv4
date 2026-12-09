@@ -1,8 +1,6 @@
 ---
 title: StoefoeBlade
-categories:
-  - Cleanmobility
-  - School
+categories: [Wind-powered vehicles]
 cover: 1.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, AutoCad, Stoefoeblade and Qblade

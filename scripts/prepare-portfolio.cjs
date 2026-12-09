@@ -57,6 +57,7 @@ async function main() {
   await resize(path.join(publicDir, "images/intro-bg.jpg"), path.join(outputRoot, "workshop.webp"), { width: 950 });
   await resize(path.join(publicDir, "images/profile.jpg"), path.join(outputRoot, "profile.webp"), { width: 320 });
   await fs.mkdir(path.dirname(manifestPath), { recursive: true });
+  projects.sort((a, b) => (b.updated ?? "").localeCompare(a.updated ?? ""));
   await fs.writeFile(manifestPath, JSON.stringify(projects));
   console.log("Prepared " + projects.length + " portfolio posts.");
 }

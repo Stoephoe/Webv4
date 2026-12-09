@@ -1,7 +1,6 @@
 ---
 title: Mini transat boat
-categories:
-  - School
+categories: [Marine engineering]
 cover: 9.jpeg
 client: Yachts and Small Craft Rotterdam University of Applied Sciences
 technologies: Inventor, Fusion, Ansys, Rhino, AutoCad, Maxsurf

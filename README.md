@@ -19,7 +19,7 @@ de Netlify Deploy Preview van de pull request voordat je samenvoegt.
 ```markdown
 ---
 title: StealthChanger
-categories: [Personal]
+categories: [3D printing]
 cover: 01-frame.jpg
 ---
 
@@ -36,7 +36,7 @@ in numerieke volgorde. Als je een selectie of andere volgorde wilt, voeg je
 bijvoorbeeld `gallery: [03-detail.jpg, 02-test.jpg]` boven de tweede regel met
 `---` toe. De bestaande projecten gebruiken zo'n selectie. Nieuwe categorieën
 verschijnen vanzelf in het filter. Open een project en kopieer de URL om een directe link naar die post te delen. Optionele velden zijn `date`, `client`,
-`technologies`, `industry` en `website`.
+`technologies`, `industry` en `website`. Met bijvoorbeeld `updated: "2026-12-09"` zet je een bijgewerkte post op datum bovenaan.
 
 ### Cv vervangen
 

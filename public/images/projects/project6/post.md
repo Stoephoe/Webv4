@@ -1,7 +1,6 @@
 ---
 title: ZL lightplan v1
-categories:
-  - Theater
+categories: [Stage & lighting]
 cover: 5.jpg
 client: Zaanlands Lyceum Vereniging
 technologies: Capture and Chamsys

@@ -1,8 +1,6 @@
 ---
 title: Hydrofoils
-categories:
-  - Cleanmobility
-  - School
+categories: [Marine engineering]
 cover: 2.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

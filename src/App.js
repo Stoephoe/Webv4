@@ -5,7 +5,6 @@ import AboutUs from "./components/About";
 import Services from "./components/Services";
 import Resume from "./components/Resume";
 import Portfolio from "./components/Portfolio";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import { useEffect, useState } from "react";
 import ClassicHeader from "./components/ClassicHeader";
@@ -59,10 +58,6 @@ function App() {
               classicHeader={classicHeader}
               darkTheme={darkTheme}
             ></Resume>
-            <Contact
-              classicHeader={classicHeader}
-              darkTheme={darkTheme}
-            ></Contact>
           </div>
           <Footer
             classicHeader={classicHeader}

@@ -1,8 +1,6 @@
 ---
 title: Solarboat
-categories:
-  - Cleanmobility
-  - School
+categories: [Marine engineering]
 cover: project1 (3).jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion

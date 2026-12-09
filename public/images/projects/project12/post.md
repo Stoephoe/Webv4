@@ -1,8 +1,6 @@
 ---
-title: Racing Aelous 2022
-categories:
-  - Cleanmobility
-  - School
+title: Racing Aeolus 2022
+categories: [Wind-powered vehicles]
 cover: 1.JPG
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

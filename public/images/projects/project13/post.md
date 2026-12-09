@@ -1,8 +1,6 @@
 ---
 title: Shell Eco Marathon 2023
-categories:
-  - Cleanmobility
-  - School
+categories: [Energy & mobility]
 cover: 1.jpeg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

@@ -1,7 +1,6 @@
 ---
 title: Verkeerd Verbonden
-categories:
-  - Theater
+categories: [Stage & lighting]
 cover: 8.jpg
 client: Lieve de Boer
 technologies: Chamsys, SketchUp and Capture

@@ -1,8 +1,6 @@
 ---
 title: Sisteract
-categories:
-  - Work
-  - Theater
+categories: [Stage & lighting]
 cover: 1.jpg
 client: Davinci college
 technologies: MagicQ, Capture

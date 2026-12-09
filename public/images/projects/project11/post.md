@@ -1,8 +1,6 @@
 ---
-title: Monaco Energy Boat Challange 2022
-categories:
-  - Cleanmobility
-  - School
+title: Monaco Energy Boat Challenge 2022
+categories: [Marine engineering]
 cover: 2.jpg
 client: Cleanmobility Amsterdam University of Applied Sciences
 technologies: Inventor, Fusion, Matlab and Eiger

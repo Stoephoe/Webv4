@@ -146,7 +146,7 @@ const ClassicHeader = ({ handleNavClick }) => {
                       setIsNavModalClose(true);
                     }}
                   >
-                    Resume
+                    Résumé
                   </Link>
                 </li>
                 <li className="nav-item">

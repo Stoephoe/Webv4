@@ -75,3 +75,23 @@
   .side-header #header .primary-menu { position: relative; }
   .side-header section[id] { scroll-margin-top: 4.5rem; }
 }
+
+.resume-section { color: #172625; background: #f0f4f0; }
+.resume-section.is-dark { color: #eef4ed; background: #182121; }
+.resume-section .container { padding-inline: clamp(1.25rem, 4vw, 4rem); }
+.resume-title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 2rem; }
+.resume-title h2 { margin: 0; color: inherit; font-size: clamp(2.2rem, 4vw, 4rem); letter-spacing: -.05em; }
+.resume-columns { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); }
+.resume-columns h3 { font-size: 1.22rem; color: inherit; margin: 0 0 .85rem; }
+.resume-columns p + h3 { margin-top: 1.75rem; }
+.resume-columns a { color: inherit; text-underline-offset: .2em; }
+.resume-list { padding: 0; margin: 0; list-style: none; }
+.resume-list li { padding-block: .7rem; border-top: 1px solid #72807c; }
+.resume-list h4 { margin: .15rem 0 0; color: inherit; font-size: 1.05rem; }
+.resume-list p { margin: .1rem 0; line-height: 1.5; }
+.resume-date, .resume-detail { font-size: .87rem; }
+.resume-date { color: #34604e; }
+.resume-section.is-dark .resume-date { color: #a9dfca; }
+@media (max-width: 700px) {
+  .resume-columns { grid-template-columns: 1fr; }
+}
