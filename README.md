@@ -2,76 +2,58 @@
 
 Welcome to the source code repository for my personal website! This repository contains all the code and assets used to build and maintain my personal website.
 
-## Table of Contents
+## Portfolio bijwerken via GitHub
 
-- [Introduction](#introduction)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-- [Usage](#usage)
-- [Features](#features)
-- [Contributing](#contributing)
-- [License](#license)
+Een project bestaat uit één map onder `public/images/projects/`. Alle tekst staat in
+`post.md`. De foto's staan ernaast. Bewerk bestanden op een aparte branch en bekijk
+de Netlify Deploy Preview van de pull request voordat je samenvoegt.
 
-## Introduction
+### Een post toevoegen
 
-This repository serves as the foundation for my personal website, where I showcase my work, share my thoughts, and provide information about myself. The website is built using modern web technologies and is designed to be responsive, accessible, and easy to maintain.
+1. Kies in GitHub **Add file → Create new file**. Gebruik bijvoorbeeld
+   `public/images/projects/stealthchanger/post.md` als bestandsnaam.
+2. Plak het voorbeeld hieronder, vul de gegevens in en sla het op je branch op.
+3. Upload op dezelfde branch de foto's naar dezelfde map via **Add file → Upload files**.
+   Gebruik voor de omslagfoto precies de bestandsnaam die bij `cover` staat, inclusief hoofdletters.
 
-## Getting Started
+```markdown
+---
+title: StealthChanger
+categories: [3D printing]
+cover: 01-frame.jpg
+---
 
-### Prerequisites
+Hier komt je inleiding.
 
-Before you begin, ensure you have met the following requirements:
+## Bouw en ontwerp
 
-- You have a working knowledge of HTML, CSS, and JavaScript.
-- You have [Git](https://git-scm.com/) installed on your local machine.
-- You have a code editor of your choice installed (e.g., Visual Studio Code, Sublime Text, etc.).
+Hier kun je vertellen wat je hebt gemaakt en welke keuzes je hebt gemaakt.
+```
 
-### Installation
+De site maakt de WebP-miniatuur en galerij tijdens de build. JPG, JPEG, PNG en WebP
+worden ondersteund. De omslag komt eerst, daarna volgen de foto's op bestandsnaam
+in numerieke volgorde. Als je een selectie of andere volgorde wilt, voeg je
+bijvoorbeeld `gallery: [03-detail.jpg, 02-test.jpg]` boven de tweede regel met
+`---` toe. De bestaande projecten gebruiken zo'n selectie. Nieuwe categorieën
+verschijnen vanzelf in het filter. Open een project en kopieer de URL om een directe link naar die post te delen. Optionele velden zijn `date`, `client`,
+`technologies`, `industry` en `website`. Met bijvoorbeeld `updated: "2026-12-09"` zet je een bijgewerkte post op datum bovenaan.
 
-1. Clone this repository to your local machine using the following command:
+### Cv vervangen
 
-   ```bash
-   git clone https://github.com/your-username/personal-website.git
-   ```
+Vervang in `public/cv/` de PDF van de gewenste taal:
 
-2. Navigate to the project directory:
+- Engels: `stef-van-der-meer.pdf`
+- Nederlands: `stef-van-der-meer-nl.pdf`
 
-   ```bash
-   cd personal-website
-   ```
+De taalknoppen bij About me en Résumé gebruiken deze vaste bestandsnamen. De korte werkervaring
+op de site staat afzonderlijk in `src/components/Resume.jsx`.
 
-3. Open the project in your code editor.
+### Lokaal bekijken
 
-## Usage
-
-To use this repository for your own personal website, follow these steps:
-
-1. Customize the content:
-   - Edit the HTML files (`index.html`, `about.html`, `portfolio.html`, etc.) to include your own information, projects, and blog posts.
-   - Replace or update the images in the `images/` directory with your own.
-   - Modify the CSS styles in the `css/` directory to match your preferred design.
-
-2. Customize the website's appearance and functionality:
-   - Feel free to add or remove JavaScript scripts in the `js/` directory to enhance the website's interactivity.
-   - Update the navigation menu in `index.html` to reflect your website's structure.
-
-3. Test your website locally:
-   - Open the HTML files in your web browser to see how your changes look and function.
-
-4. Deploy your website:
-   - Choose a web hosting service (e.g., GitHub Pages, Netlify, or a custom server) to host your website.
-   - Upload the modified files to your hosting environment.
-
-5. Continuously update and maintain your website as needed.
-
-## Features
-
-- Responsive design for a seamless user experience on various devices.
-- Clean and well-organized code structure.
-- Easily customizable content and styles.
-- Built-in accessibility features to ensure inclusivity.
-- Sample sections for an about page, portfolio, blog, and contact information.
+Gebruik Node.js 22 LTS, voer `npm ci` uit en start met `npm start`.
+Na aanpassingen aan een post of foto herstart je de ontwikkelserver om de
+afbeeldingen en het projectoverzicht opnieuw te genereren. Met `npm run build`
+maak je de productieversie in `build/`.
 
 ## Contributing
 

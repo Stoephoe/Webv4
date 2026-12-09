@@ -1,83 +1,18 @@
 import React from "react";
-import Typewriter from "typewriter-effect";
-import videobg from "../videos/home.mp4";
 
-const Home = ({ classicHeader, darkTheme, handleNavClick }) => {
+export default function Home() {
   return (
-    <section id="home">
-      <div className="hero-wrap">
-        <div className="hero-mask opacity-8 bg-dark" />
-
-        {/* ---------------image background------------------ */}
-        <div
-
-          className="hero-bg parallax"
-          style={{width:"device-width", initialScale: 1, minimumScale: 1, userScalable: "no", backgroundImage: 'url("images/intro-bg.jpg")' }}
-        ></div>
-
-        {/* -------------------video background---------------------- */}
-
-        {/* <div className="player hero-bg parallax">
-          <video
-            src={videobg}
-            autoPlay
-            muted
-            loop
-            style={{ width: "100%", height: "100vh", objectFit: "cover" }}
-          ></video>
-        </div> */}
-
-        <div className="hero-content section d-flex min-vh-100">
-          <div className="container my-auto">
-            <div className="row">
-              <div className="col-12 text-center">
-                <p className="text-7 fw-500 text-white mb-2 mb-md-3">Welcome</p>
-                <h2 className="text-16 fw-600 text-white mb-2 mb-md-3">
-                  <Typewriter
-                    options={{
-                      strings: [
-                        "I am Stef.",
-                        "I am an Engineer.",
-                        "I am a Mechanical designer.",
-                        "I am a Nerd.",
-                      ],
-                      autoStart: true,
-                      loop: true,
-                    }}
-                  />
-                </h2>
-                <p className="text-5 text-light mb-4">
-                  based in Zaandam.
-                </p>
-                <a
-                  href="#contact"
-                  className="btn btn-outline-primary rounded-pill shadow-none smooth-scroll mt-2"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleNavClick("portfolio");
-                  }}
-                >
-                  My work
-                </a>
-              </div>
-            </div>
-          </div>
-          <a
-            href="#about"
-            className="scroll-down-arrow text-white smooth-scroll"
-            onClick={(e) => {
-              e.preventDefault();
-              handleNavClick("about");
-            }}
-          >
-            <span className="animated">
-              <i className="fa fa-chevron-down" />
-            </span>
-          </a>
+    <section id="home" className="workshop-intro" aria-labelledby="intro-title">
+      <div className="intro-copy">
+        <p className="intro-role">Senior Operator Mechanic</p>
+        <h2 id="intro-title">Stef van<br />der Meer<span>.</span></h2>
+        <p className="intro-summary">I work offshore, where I operate and maintain production equipment. Back on shore, I design, build and test things, from turbine blades to solar racing boats.</p>
+        <div className="intro-links">
+          <a className="intro-primary" href="#portfolio">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a href="#about">About me</a>
         </div>
       </div>
+      <img className="intro-photo" src="portfolio-media/workshop.webp" alt="Stef setting up a mechanical test rig in the workshop" fetchpriority="high" />
     </section>
   );
-};
-
-export default Home;
+}

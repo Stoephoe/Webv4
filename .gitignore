@@ -130,3 +130,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Created from the portfolio posts before start, build and test.
+/public/portfolio-media/
+/src/generated/
+/build/
+/public/portfolio/*.html
