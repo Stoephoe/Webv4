@@ -14,7 +14,15 @@ test("portfolio categories filter the project list", () => {
   expect(cards()).toHaveLength(projects.length);
 });
 
-test("the CV downloads from its permanent public address", () => {
+test("both CV languages have their own PDF download", () => {
   render(<CvLink />);
-  expect(screen.getByRole("link", { name: "Download CV (PDF)" })).toHaveAttribute("href", "/cv/stef-van-der-meer.pdf");
+  for (const [label, language, file] of [
+    ["Download CV in English", "en", "stef-van-der-meer.pdf"],
+    ["Download cv in het Nederlands", "nl", "stef-van-der-meer-nl.pdf"],
+  ]) {
+    const link = screen.getByRole("link", { name: label });
+    expect(link).toHaveAttribute("href", "/cv/" + file);
+    expect(link).toHaveAttribute("hreflang", language);
+    expect(link).toHaveAttribute("download", "Stef-van-der-Meer-CV-" + language.toUpperCase() + ".pdf");
+  }
 });

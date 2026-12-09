@@ -40,9 +40,12 @@ verschijnen vanzelf in het filter. Open een project en kopieer de URL om een dir
 
 ### Cv vervangen
 
-Upload je nieuwe PDF naar `public/cv/` onder de naam `stef-van-der-meer.pdf`
-en vervang het bestaande bestand. Beide downloadknoppen gebruiken dezelfde
-[vaste link](https://stefvdm.com/cv/stef-van-der-meer.pdf). De korte werkervaring
+Vervang in `public/cv/` de PDF van de gewenste taal:
+
+- Engels: `stef-van-der-meer.pdf`
+- Nederlands: `stef-van-der-meer-nl.pdf`
+
+De taalknoppen bij About me en Résumé gebruiken deze vaste bestandsnamen. De korte werkervaring
 op de site staat afzonderlijk in `src/components/Resume.jsx`.
 
 ### Lokaal bekijken
