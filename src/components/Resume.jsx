@@ -1,5 +1,5 @@
 import React from "react";
-import resumeFile from "../documents/resume.zip";
+import CvLink from "./CvLink";
 
 const Resume = ({ classicHeader, darkTheme }) => {
   const educationDetails = [
@@ -13,6 +13,12 @@ const Resume = ({ classicHeader, darkTheme }) => {
   ];
 
   const experienceDetails = [
+    {
+      yearRange: "2023 – present",
+      title: "Offshore Operator Mechanic",
+      place: "Eni Energy Nederland (formerly Neptune Energy)",
+      desc: "I joined as an Operator Mechanic in December 2023 and became Senior Operator Mechanic in September 2025. I combine control room operations with mechanical maintenance and troubleshooting.",
+    },
     {
       yearRange: "2018 - 2020",
       title: "Theater Technician",
@@ -215,16 +221,7 @@ const Resume = ({ classicHeader, darkTheme }) => {
             ))}
         </div>
         <div className="text-center mt-5">
-          <a
-            className="btn btn-outline-secondary rounded-pill shadow-none"
-            href={resumeFile}
-            download
-          >
-            Download CV
-            <span className="ms-1">
-              <i className="fas fa-download" />
-            </span>
-          </a>
+          <CvLink />
         </div>
       </div>
     </section>

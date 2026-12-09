@@ -5,7 +5,6 @@ import AboutUs from "./components/About";
 import Services from "./components/Services";
 import Resume from "./components/Resume";
 import Portfolio from "./components/Portfolio";
-import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import { useEffect, useState } from "react";
@@ -13,7 +12,6 @@ import ClassicHeader from "./components/ClassicHeader";
 import { commonConfig } from "./config/commonConfig";
 import TermsAndConditions from "./components/TermsAndConditions";
 import Disclaimer from "./components/Disclaimer";
-import PreLoader from "./components/Preloader";
 import { Tooltip } from "./components/Tooltip";
 
 function App() {
@@ -25,34 +23,12 @@ function App() {
   };
 
   const [scrollTopVisible, setScrollTopVisible] = useState(false);
-  const [isLoading, setisLoading] = useState(true);
   useEffect(() => {
-    const loadingTimeout = setTimeout(() => {
-      setisLoading(false);
-    }, 1000);
-    return () => {
-      clearTimeout(loadingTimeout);
-    };
+    const onScroll = () => setScrollTopVisible(window.scrollY > 400);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  const checkScrollTop = () => {
-    let scrollTopBtn = document.getElementById("back-to-top");
-
-    if (scrollTopBtn) {
-      if (
-        document.body.scrollTop > 400 ||
-        document.documentElement.scrollTop > 400
-      ) {
-        setScrollTopVisible(true);
-      } else {
-        setScrollTopVisible(false);
-      }
-    }
-  };
-
-  if (typeof window !== "undefined") {
-    window.addEventListener("scroll", checkScrollTop);
-  }
 
   return (
     <>
@@ -60,7 +36,6 @@ function App() {
         style={{ position: "relative" }}
         className={classicHeader ? "" : "side-header"}
       >
-        {isLoading && <PreLoader></PreLoader>}
 
         <div id="main-wrapper">
           {classicHeader ? (
@@ -70,11 +45,8 @@ function App() {
           )}
 
           <div id="content" role="main">
-            <Home
-              classicHeader={classicHeader}
-              darkTheme={darkTheme}
-              handleNavClick={handleNavClick}
-            ></Home>
+            <Home />
+            <Portfolio darkTheme={darkTheme} />
             <AboutUs
               classicHeader={classicHeader}
               darkTheme={darkTheme}
@@ -87,10 +59,6 @@ function App() {
               classicHeader={classicHeader}
               darkTheme={darkTheme}
             ></Resume>
-            <Portfolio
-              classicHeader={classicHeader}
-              darkTheme={darkTheme}
-            ></Portfolio>
             <Contact
               classicHeader={classicHeader}
               darkTheme={darkTheme}

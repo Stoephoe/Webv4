@@ -24,9 +24,9 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
             <span className="bg-dark-2 rounded-pill p-2 mb-lg-1 d-none d-lg-inline-block">
               <img
                 className="img-fluid rounded-pill d-block"
-                src="images/profile.jpg"
+                src="portfolio-media/profile.webp"
                 title="I'm Stef"
-                alt="profile"
+                alt=""
               />
             </span>
             <h1 className="text-5 text-white text-center mb-0 d-lg-block">
@@ -59,6 +59,23 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
                   }}
                 >
                   Home
+                </Link>
+              </li>
+              <li className="nav-item">
+                <Link
+                  className="nav-link "
+                  smooth
+                  duration={500}
+                  style={{ cursor: "pointer" }}
+                  activeClass="active"
+                  spy
+                  to="portfolio"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsNavModalClose(true);
+                  }}
+                >
+                  Portfolio
                 </Link>
               </li>
               <li className="nav-item">
@@ -112,23 +129,7 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
                   Resume
                 </Link>
               </li>
-              <li className="nav-item">
-                <Link
-                  className="nav-link "
-                  smooth
-                  duration={500}
-                  style={{ cursor: "pointer" }}
-                  activeClass="active"
-                  spy
-                  to="portfolio"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    setIsNavModalClose(true);
-                  }}
-                >
-                  Portfolio
-                </Link>
-              </li>
+
               
             </ul>
           </div>
@@ -136,11 +137,12 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
             <li className="social-icons-github">
               <Tooltip text="GitHub" placement="top">
                 <a
+                  aria-label="GitHub"
                   href="https://github.com/Stoephoe"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <i class="fa-brands fa-github"></i>
+                  <i className="fa-brands fa-github"></i>
                 </a>
               </Tooltip>
             </li>
@@ -152,6 +154,9 @@ const Header = ({ classicHeader, darkTheme, homeRef, handleNavClick }) => {
             className={
               isNavModalClose ? "navbar-toggler" : "navbar-toggler show"
             }
+            aria-label="Toggle navigation"
+            aria-expanded={!isNavModalClose}
+            aria-controls="header-nav"
             id="navbar-toggler"
             type="button"
           >
